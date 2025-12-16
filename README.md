@@ -1,90 +1,17 @@
-# 📦 Final Assignment: Build, Organize, and Deploy a Multipage Website
+# Senait's Coffee Website
 
-You're now ready to bring everything together—HTML, CSS, JavaScript, planning, structure, and deployment. This final project challenges you to **conceptualize, build, and deploy a multi-page website** that is responsive, interactive, and ready for the real world.
+This project is my personal take on a coffee shop website. I wanted to build something that looks inviting, feels warm, and works smoothly on any device. The goal was to combine good design with interactive features, so visitors can enjoy browsing the menu, seeing the team, and exploring products without any hassle.
 
-This assignment will guide you from planning your site all the way to deploying it online. Let’s make your project *production-worthy*! 🚀
+The website has multiple pages, each with its own focus. The homepage introduces the café with a hero section, a few highlighted features, and a photo gallery. The about page tells the story of the team, showing the manager, head barista, and the roaster. On the menu page, visitors can see drinks and pastries laid out in a clear grid. The shop page displays products with images and prices, and it includes a simple cart summary. The contact page has a working form and a map so customers can easily find the café.
 
----
+I wanted the website to feel like a real coffee shop experience, so I chose colors that are easy on the eyes. The background is a light latte shade. Cards and sections are Macchiato Beige, while buttons and highlights use a Cappuccino Tan. Panels and the hero area have a soft Vanilla Foam tone. Text and headings use a subtle charcoal color to keep everything readable and balanced. I also added subtle shadows, rounded corners, and smooth transitions to give the site a friendly, dynamic feel.
 
-## 🌐🎯 Part 1: Planning and Organizing a Multipage Website
+On the interactive side, I included a hero image slider, flip cards, modals, color-changing boxes, and rotating elements. The navigation bar is responsive, collapsing on smaller screens, and the layout uses both CSS Grid and Flexbox. Form validation provides helpful feedback if users enter something wrong. All these features together make the website feel alive without being overwhelming.
 
-Before you write any code, take time to plan:
+The code is organized in a simple and maintainable way. All styling is in `style.css`, and all interactivity is handled in `script.js`. Images are stored in a dedicated folder. Everything is built with HTML5, CSS3, and JavaScript, so it works locally by opening `index.html` or can be deployed online.
 
-* Define your website's purpose (portfolio, product showcase, blog, etc.)
-* Outline 3–5 pages (e.g., Home, About, Services, Contact, Gallery)
-* Sketch or describe the layout of each page
-* Map out internal navigation (how pages link to one another)
+For deployment, I used GitHub and Netlify. On GitHub, the repository keeps all the files neatly organized. On Netlify, I connected the GitHub repo so the site can be live with just a few clicks. 
 
-**Goal:** Show intentional structure and user journey across the site.
+Overall, this project helped me practice intermediate web development skills. It combines structure, style, and interactivity in a way that feels approachable but still polished. I’m happy with how it turned out, and it’s ready for visitors to explore Senait’s Coffee online.
 
----
-
-## 🌍💻 Part 2: Build the Website Using HTML5, CSS, and JavaScript
-
-Using your plan, begin building:
-
-* Use HTML5 for semantic structure
-* Apply CSS for responsive layout, styling, and animations
-* Use JavaScript to add interactivity (menus, forms, toggles, dynamic content)
-
-Each page should:
-
-* Be mobile-responsive
-* Share a consistent layout/header/footer
-* Include at least one interactive element (e.g., form validation, toggle menu, animation on scroll)
-
-**Goal:** Integrate everything you’ve learned in a cohesive, functioning project.
-
----
-
-## 🛠️🚀 Part 3: Best Practices for Code Organization
-
-Before deployment, refactor your project to follow production-friendly practices:
-
-* Organize files in folders (`/css`, `/js`, `/images`, etc.)
-* Write clean, modular, and commented code
-* Use meaningful file names and relative paths
-* Validate your HTML/CSS and test on different screen sizes
-
-**Goal:** Prepare your codebase to be readable, maintainable, and scalable.
-
----
-
-## 🌐🚀 Part 4: Introduction to Hosting and Deployment
-
-Once your project is complete, choose a method to **host your site online**.
-
-You can use:
-
-* **GitHub Pages** (great for portfolios and static sites)
-* **Netlify** (powerful CI/CD features and easy form support)
-* **Vercel** (lightning-fast deployment for frontend projects)
-
-Deploy your project and confirm that:
-
-* All links and scripts work
-* It loads properly on mobile and desktop
-* It has a clear, shareable URL
-
-**Goal:** Publish your work online and make it accessible to the world.
-
----
-
-## Deliverables
-
-1. A GitHub repository containing:
-
-   * Your complete project code, properly organized
-   * A `README.md` file explaining your project purpose, structure, and live URL
-2. A live deployed website (hosted via GitHub Pages, Netlify, or Vercel)
-
----
-
-## Outcome
-
-* Clarity and thoroughness of planning documentation
-* Proper use of HTML5, CSS, and JavaScript across multiple pages
-* Responsive and accessible design
-* Clean, well-organized, and commented code
-* Successful live deployment with a working link
-* Evidence of following best practices
+All work is done by me, Senait. Images are either placeholders or free stock images that fit the coffee shop theme.

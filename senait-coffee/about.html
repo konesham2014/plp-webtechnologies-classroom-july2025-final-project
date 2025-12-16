@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Senait Coffee</title>
+  <style>
+    :root {
+      --bg: #F4EDE5;           
+      --card: #E7D7C1;         
+      --accent: #D2B48C;       
+      --panel: #FFF8E7;        
+      --text: #3C3C3C;        
+      --muted: #6b7280;        
+      --glass: rgba(255, 255, 255, 0.6);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: Inter, 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    header, footer { 
+      padding: 18px 0;
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, var(--accent), #C19A6B);
+      color: #fff;
+    }
+
+    .header-inner {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-weight: 700;
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.25rem;
+    }
+
+    .main-nav ul {
+      display: flex;
+      gap: 12px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .main-nav a {
+      color: rgba(255, 255, 255, 0.9);
+      text-decoration: none;
+      padding: 6px 8px;
+      border-radius: 6px;
+    }
+
+    .panel {
+      background: var(--panel);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 18px rgba(12, 35, 64, 0.06);
+      margin: 28px 0;
+    }
+
+    /* About Page Specific */
+    h1, h2 {
+      color: var(--text);
+      text-align: center;
+    }
+
+    .lead {
+      text-align: center;
+      max-width: 48ch;
+      margin: 1rem auto 3rem auto;
+      color: var(--text);
+    }
+
+    .team {
+      text-align: center;
+      margin: 4rem 0;
+    }
+
+    .team h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .team-list {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .team-member {
+      background: var(--card);
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(12, 35, 64, 0.06);
+      min-width: 180px;
+      transition: transform 0.2s ease;
+    }
+
+    .team-member:hover {
+      transform: translateY(-5px);
+    }
+
+    .team-member h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .team-member p {
+      font-size: 1rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .story {
+      text-align: center;
+      margin-top: 4rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      color: var(--text);
+    }
+
+    .site-footer {
+      background: var(--accent);
+      color: #fff;
+      text-align: center;
+      padding: 12px 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .team-list { flex-direction: column; align-items: center; }
+      .main-nav { display: none; }
+      .nav-toggle { display: block; background: transparent; border: none; color: #fff; font-size: 1.3rem; }
+      .main-nav.open { display: block; background: var(--card); position: absolute; top: 64px; left: 18px; right: 18px; padding: 12px; border-radius: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Senait's Coffee</a>
+      <!--<button id="navToggle" class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>-->
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="locations.html">Locations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container panel">
+    <h1>About Senait's Coffee</h1>
+    <p class="lead">We started as a small neighborhood coffee stall and grew into a community favorite. Our mission: exceptional coffee, warm service, and sustainable choices.</p>
+
+    <section class="team">
+      <h2>Our Team</h2>
+      <div class="team-list">
+        <div class="team-member">
+          <h3>Martha</h3>
+          <p>Head Barista</p>
+        </div>
+        <div class="team-member">
+          <h3>Senait</h3>
+          <p>Manager</p>
+        </div>
+        <div class="team-member">
+          <h3>Mike</h3>
+          <p>Roaster</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story">
+      <h2>Our Story</h2>
+      <p>We believe coffee can bring people together. We roast thoughtfully and source ethically.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Senait's Coffee</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
