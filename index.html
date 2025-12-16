@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Senait's Coffee — Home</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Senait's Coffee</a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="locations.html">Locations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="btn ghost" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h1>Fresh coffee. Friendly place.</h1>
+        <p class="lead">Carefully roasted beans, cozy atmosphere. Sip slowly.</p>
+        <div class="hero-cta">
+          <a href="menu.html" class="btn">See Menu</a>
+          <button id="openPromo" class="btn ghost">Today's Special</button>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="slider" id="slider">
+          <div class="slide" data-title="Espresso" style="background-image:url('assets/images/slide1.jpg')"><span>Espresso</span></div>
+          <div class="slide" data-title="Latte" style="background-image:url('assets/images/slide2.jpg')"><span>Latte</span></div>
+          <div class="slide" data-title="Pour Over" style="background-image:url('assets/images/slide3.jpg')"><span>Pour Over</span></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="container features">
+      <article class="feature" data-animate>
+        <h3>Small Batch Roasts</h3>
+        <p>We roast in small batches to preserve flavor.</p>
+      </article>
+      <article class="feature" data-animate>
+        <h3>Local Ingredients</h3>
+        <p>Pastries and syrups sourced locally.</p>
+      </article>
+      <article class="feature" data-animate>
+        <h3>Community First</h3>
+        <p>Events and a place to meet your neighbors.</p>
+      </article>
+    </section>
+
+    
+    <section class="container gallery-rotator">
+      <h2>Gallery</h2>
+      <div class="rotator" id="autoGallery">
+        <img src="assets/images/gallery1.jpg" alt="coffee cup">
+        <img src="assets/images/gallery2.jpg" alt="beans">
+        <img src="assets/images/gallery3.jpg" alt="barista">
+        <img src="assets/images/gallery4.jpg" alt="pastry">
+      </div>
+    </section>
+
+  </main>
+
+  
+  <div id="promoModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="promoTitle">
+    <div class="modal-panel">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <h3 id="promoTitle">Today's Special</h3>
+      <p id="promoText">Caramel Latte 20% off for today only!</p>
+      <button class="btn" id="claimPromo">Claim Offer</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Senait's Coffee, crafted with care.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
